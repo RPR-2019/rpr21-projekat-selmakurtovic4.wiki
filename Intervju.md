@@ -28,4 +28,8 @@
 29. Postoji li jos nesto sto treba biti u meniju sto nisam navela i da li mogu dodati jos neke stvari po zelji?
 30. Da li kino ima svoje posebne kartice za clanove?
 31. Da li postoje neke posebne pogodnosti za posjetioce kina kada ispune odredjene uvjete, recimo besplatne karte?
+32. Da li je ovo aplikacija za kino koje ima samo jednu poslovnicu ili vise njih?
+33. Ukoliko postoji vise poslovnica, koje su to?
+34. Da li onda treba biti omogucena filtracija liste filmova po poslovnicama?
+
 
