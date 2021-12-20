@@ -31,6 +31,8 @@
 32. Da li je ovo aplikacija za kino koje ima samo jednu poslovnicu ili vise njih?
 33. Ukoliko postoji vise poslovnica, koje su to?
 34. Da li onda treba biti omogucena filtracija liste filmova po poslovnicama?
-
+35. Da li lista svih trenutno aktuelni filmova treba biti stavka menija ili treba biti na naslovnoj strani?
+36. Po kojim se sve kriterijima mogu filmovi filtrirati?
+37. Da li u formi za informacije o odredjenom filmu nalazi opcija kupovine karata za taj film?
 
 
